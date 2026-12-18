@@ -58,7 +58,7 @@
 
 ### 5 步极简上手路线（逐字指令均在上方手册中）
 
-1. **自动建库（2 分钟）**：下载仓库，让本地 AI 通读 `README.md` 与 [`templates/empty-vault/AGENTS.md`](./templates/empty-vault/AGENTS.md)，自动把 `templates/empty-vault/` 复制初始化为你的 `~/Documents/MyBrainOS`（Obsidian 同步打开随时人眼翻看）。
+1. **自动建库（2 分钟）**：下载仓库，让本地 AI 通读 `README.md` 与 [`templates/empty-vault/AGENTS.md`](./templates/empty-vault/AGENTS.md)，把 `templates/empty-vault/` 以及仓库里的 `prompts/` 和 `templates/card-schema-spec.md` 一并复制到 `~/Documents/MyBrainOS/07-索引与自进化引擎/规则参考/`，再用 Obsidian 打开这个目录随时人眼翻看。
 2. **存量体检与冷启动（10 分钟）**：已有 Obsidian/印象笔记/Notion 老库或旧 Skill 的，先让 AI **只读体检**不改原文件；挑 **3–8 篇纯手写代表作**（或走 3 轮 6 问零文档访谈），建好自我档案、核心认知与两轮盲测《个人语言+表达风格指纹》。
 3. **先小批验证，跑 A/B 对照测试（15 分钟）**：第 1 天先喂极简起步包，用 3 道真题（写作 / 决策 / 对外答疑+超纲边界）对比「老库或裸问」与「BrainOS 新库」，通过 **6 维量化指标**验收后再分批迁移多年历史资料。
 4. **日常稳态循环**：平时素材随手扔进 `_投放箱/`，按手册 3 条核心指令做「清洗 → 2 分钟拍板入库 → 干活调用 → 每周 3 分钟体检」。
